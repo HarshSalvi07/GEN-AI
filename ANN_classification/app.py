@@ -46,11 +46,11 @@ input_data = pd.DataFrame({
 })
 
 
-## One-hot encoding 'Geography'
+## One-hot encoding 'Geography' field
 geo_encoded = onehot_encoder_geo.transform([[geography]]).toarray()
 geo_encoded_df = pd.DataFrame(geo_encoded,columns=onehot_encoder_geo.get_feature_names_out(['Geography']))
 
-## Concatinating onehot encoded data
+## Concatinating One-hot encoded data
 input_data=pd.concat([input_data.reset_index(drop=True),geo_encoded_df],axis=1)
 
 #Scaling the input data
