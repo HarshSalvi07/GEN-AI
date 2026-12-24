@@ -1,1 +1,69 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
 venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model checkpoints and trained models
+checkpoints/
+*.h5
+*.keras
+*.ckpt
+*.pb
+saved_model/
+models/
+
+# TensorFlow
+logs/
+runs/
+tensorboard/
+*.tfevents.*
+
+# PyTorch
+*.pt
+*.pth
+*.onnx
+
+# Dataset files (if generated or downloaded)
+data/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+
+# Temporary files
+*.tmp
+*.log
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+*.txt
+!README.txt
